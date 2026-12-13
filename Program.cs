@@ -1,5 +1,5 @@
 ﻿using AdventOfCode.Helpers;
-using AdventOfCode.Year2025;
+using AdventOfCode.Year2026;
 using System;
 
 namespace AdventOfCode
@@ -8,8 +8,8 @@ namespace AdventOfCode
     {
         static void Main(string[] args)
         {
-            //NewYearGenerator.GenerateNextYear(2025);
-            Type dayType = typeof(Day10);
+            //NewYearGenerator.GenerateNextYear(2026);
+            Type dayType = typeof(Day02);
 
 
             var files = StaticHelpers.GetAllTxtFiles(dayType);
